@@ -1,0 +1,1 @@
+![](https://github.com/Laura-Oliveira/gesta-predio-code-a-city/blob/master/sIng.jpg?raw=true)
